@@ -1,0 +1,16 @@
+{
+	"name": "akadf4545",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "90c397cb-64c7-459f-9aca-54a6cd18365d",
+		"tenantId": "d0501d6b-df52-402d-b580-aa0c513f1a04"
+	}
+}
