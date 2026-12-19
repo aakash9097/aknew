@@ -1,0 +1,22 @@
+{
+	"name": "DS_HTTP_Iris_CSV",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "GITcsv",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation",
+				"relativeUrl": "mwaskom/seaborn-data/master/iris.csv"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
