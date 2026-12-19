@@ -10,7 +10,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "Anonymous_csv",
+				"fileName": "iris.csv",
+				"folderPath": "Anonymous_csv/mwaskom/seaborn-data/master",
 				"fileSystem": "bronze"
 			},
 			"columnDelimiter": ",",
